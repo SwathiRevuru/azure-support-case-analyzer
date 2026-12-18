@@ -17,6 +17,6 @@ applied to real cloud support work experience.
 This project bridges my Azure support background with Python skills 
 needed for data modernization work on Google Cloud Platform.
 
-**Start Date:** June 9, 2025
+**Start Date:** Dec 18, 2026
 
 README will be completed as the project is built.
