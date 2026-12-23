@@ -1,8 +1,8 @@
 # Azure Support Case Analyzer
 
 **Status:** Complete
-**Start Date:** Dec 18, 2026
 
+**Start Date:** Dec 18, 2026
 ## Purpose
 
 A Python data processing script that reads support case data from a CSV file, calculates resolution time averages by category, and identifies patterns. It demonstrates Python fundamentals applied to real cloud support work experience.
