@@ -55,7 +55,7 @@ All data is fictional and created for learning purposes.
 Requires Python 3.8+ and no external libraries.
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/azure-support-case-analyzer.git
+git clone https://github.com/SwathiRevuru/azure-support-case-analyzer.git
 cd azure-support-case-analyzer
 python3 analyze-cases.py
 ```
