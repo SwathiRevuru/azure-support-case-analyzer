@@ -92,10 +92,8 @@ Technical cases take the longest to resolve (about 11.8 hours on average) and al
 
 ## What I Learned
 
-- Reading and parsing CSV files with Python's built-in `csv` module
-- Grouping and aggregating data with dictionaries
-- Handling bad input and missing files without crashing
-- Writing clear commit messages and documenting a project
+- Running a Python script from the command line in PowerShell, including navigating folders with cd and dir
+- Unzipping a downloaded GitHub repo and testing it from a fresh copy to confirm it works for someone else
 
 ## Future Improvements
 
