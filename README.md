@@ -92,8 +92,16 @@ Technical cases take the longest to resolve (about 11.8 hours on average) and al
 
 ## What I Learned
 
-- Running a Python script from the command line in PowerShell, including navigating folders with cd and dir
-- Unzipping a downloaded GitHub repo and testing it from a fresh copy to confirm it works for someone else
+- Reading and parsing CSV files with Python's built-in `csv` module
+- Grouping and aggregating data with dictionaries to calculate averages per category
+- Handling bad input and missing files without crashing the script
+- Running a Python script from the command line in PowerShell and navigating folders with `cd` and `dir`
+- Testing my project from a fresh download of the repo to confirm it works for someone else
+- Writing clear commit messages and documenting a project in a README
+
+### A problem I ran into
+
+When I first tried to run the script, I was in the wrong folder (and pointing at the ZIP file instead of the unzipped project). I fixed it by unzipping the download, moving into the project folder, and checking the files with `dir` before running `python analyze-cases.py`.
 
 ## Future Improvements
 
